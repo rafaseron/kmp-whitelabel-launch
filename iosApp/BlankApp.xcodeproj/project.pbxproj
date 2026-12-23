@@ -1,0 +1,152 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        A10000000000000000000001 /* BlankApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002 /* BlankApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        A10000000000000000000002 /* BlankApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlankApp.swift; sourceTree = "<group>"; };
+        A10000000000000000000003 /* BlankApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = BlankApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+        A10000000000000000000004 = {
+            isa = PBXGroup;
+            children = (A10000000000000000000002 /* BlankApp.swift */, A10000000000000000000005 /* Products */);
+            sourceTree = "<group>";
+        };
+        A10000000000000000000005 /* Products */ = {
+            isa = PBXGroup;
+            children = (A10000000000000000000003 /* BlankApp.app */);
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        A10000000000000000000006 /* BlankApp */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A10000000000000000000009;
+            buildPhases = (
+                A10000000000000000000008 /* Build Compose framework */,
+                A10000000000000000000007 /* Sources */,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = BlankApp;
+            productName = BlankApp;
+            productReference = A10000000000000000000003 /* BlankApp.app */;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXSourcesBuildPhase section */
+        A10000000000000000000007 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (A10000000000000000000001 /* BlankApp.swift in Sources */);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+        A10000000000000000000008 /* Build Compose framework */ = {
+            isa = PBXShellScriptBuildPhase;
+            alwaysOutOfDate = 1;
+            buildActionMask = 2147483647;
+            files = ();
+            inputPaths = ();
+            name = "Build Compose framework";
+            outputPaths = ();
+            runOnlyForDeploymentPostprocessing = 0;
+            shellPath = /bin/sh;
+            shellScript = "set -eu\ncd \"$SRCROOT/..\"\n./gradlew :shared:embedAndSignAppleFrameworkForXcode\n";
+        };
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXProject section */
+        A10000000000000000000000 /* Project object */ = {
+            isa = PBXProject;
+            buildConfigurationList = A1000000000000000000000A;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = "pt-BR";
+            knownRegions = ("pt-BR", Base, en);
+            mainGroup = A10000000000000000000004;
+            productRefGroup = A10000000000000000000005 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A10000000000000000000006 /* BlankApp */);
+        };
+/* End PBXProject section */
+
+/* Begin XCBuildConfiguration section */
+        A1000000000000000000000B /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                "ARCHS[sdk=iphonesimulator*]" = arm64;
+                ENABLE_USER_SCRIPT_SANDBOXING = NO;
+                FRAMEWORK_SEARCH_PATHS = ("$(inherited)", "$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)");
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+                MARKETING_VERSION = 1.0;
+                CURRENT_PROJECT_VERSION = 1;
+                OTHER_LDFLAGS = ("$(inherited)", "-framework", SharedUI);
+                PRODUCT_BUNDLE_IDENTIFIER = br.com.rafaseron.blankapp;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SDKROOT = iphoneos;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        A1000000000000000000000C /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                "ARCHS[sdk=iphonesimulator*]" = arm64;
+                ENABLE_USER_SCRIPT_SANDBOXING = NO;
+                FRAMEWORK_SEARCH_PATHS = ("$(inherited)", "$(SRCROOT)/../shared/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)");
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+                MARKETING_VERSION = 1.0;
+                CURRENT_PROJECT_VERSION = 1;
+                OTHER_LDFLAGS = ("$(inherited)", "-framework", SharedUI);
+                PRODUCT_BUNDLE_IDENTIFIER = br.com.rafaseron.blankapp;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SDKROOT = iphoneos;
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+        A1000000000000000000000D /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {}; name = Debug; };
+        A1000000000000000000000E /* Release */ = {isa = XCBuildConfiguration; buildSettings = {}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        A10000000000000000000009 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A1000000000000000000000B /* Debug */, A1000000000000000000000C /* Release */);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A1000000000000000000000A = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A1000000000000000000000D /* Debug */, A1000000000000000000000E /* Release */);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = A10000000000000000000000 /* Project object */;
+}
